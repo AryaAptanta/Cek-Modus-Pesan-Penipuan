@@ -23,16 +23,3 @@ CekModus menerima teks pesan SMS atau WhatsApp, lalu mengklasifikasikannya sebag
 - Kolom: `Teks`, `label`. Simpan sebagai `data/sms.csv`.
 
 **Dataset uji tambahan (buatan sendiri):** `data/uji_baru.csv`, 30 pesan teks baru. Dibuat oleh penulis dengan bantuan AI, lalu labelnya diperiksa manual. Dataset ini kecil dan hanya dipakai untuk membandingkan prompt, bukan untuk melatih model.
-
-## Cara Menjalankan
-
-### 1. Training model lokal (Google Colab, GPU T4)
-Unggah `cekmodus.zip`, lalu jalankan:
-
-    !unzip cekmodus.zip
-    %cd cekmodus
-    # unggah sms.csv ke folder data
-    !python train.py data/sms.csv
-    !zip -r model.zip model
-
-Unduh
